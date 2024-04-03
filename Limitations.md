@@ -1,0 +1,1 @@
+TODO: list the limitations of this command plugin, versus `aio app run --local`
